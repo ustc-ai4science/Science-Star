@@ -1,6 +1,6 @@
-<h1 align="center">🌟 Science-Star — Your Scientific AI Agents</h1>
+<h1 align="center">🌟 Science-Star — The Open-Source Infrastructure Behind PaperArena</h1>
 
-<p align="center"><i>Build, extend, and experiment with scientific agents. One platform. Zero friction.</i></p>
+<p align="center"><a href="https://github.com/ustc-ai4science/PaperArena">PaperArena benchmark, paper, and evaluation code</a></p>
 
 <p align="center">
   <a href="https://github.com/Melmaphother/Science-Star/stargazers"><img src="https://img.shields.io/github/stars/Melmaphother/Science-Star" alt="GitHub Repo stars"></a>
@@ -17,6 +17,8 @@
 <details open>
 <summary><b>Recent Updates</b></summary>
 
+- [2026.12] **PaperArena**, built on **Science-Star**, is featured in the [**Stanford AI Index Report 2026**](https://hai.stanford.edu/ai-index/2026-ai-index-report/). Its benchmark results are highlighted in Key Finding 5 of the [**Science**](https://hai.stanford.edu/ai-index/2026-ai-index-report/science) chapter.
+- [2026.04] **Nature** cited PaperArena in its news article [**Human scientists trounce the best AI agents on complex tasks**](https://www.nature.com/articles/d41586-026-01199-z).
 - [2026.02] **Major Update**: More benchmark support, multi-agent architecture (CodeAgent + search agent), refactored run scripts (`run_multi_agent.py` / `run_single_agent.py`), and streamlined project structure.
 - [2025.08] **Science-Star Init**: We release Science-Star — an open platform for building, extending, and experimenting with scientific agents.
 
@@ -24,7 +26,9 @@
 
 ## 🧠 Overview
 
-**Science-Star** is your open-source platform for scientific AI agents. Built on the **ReAct** engine with Planning, Action, Memory, and Reflection, it ships with **Humanity's Last Exam (HLE)** and **GAIA** benchmarks, rich tooling (search, crawl, PDF, browser, RAG), and end-to-end visualization. One command to run, one platform to extend—whether you're a researcher or a developer, Science-Star gets you from idea to experiment, fast.
+**Science-Star** and **[PaperArena](https://github.com/ustc-ai4science/PaperArena)** are part of the same research project. PaperArena benchmarks tool-augmented agent reasoning over scientific literature and builds on Science-Star’s agent runtime, tool library, and evaluation infrastructure.
+
+Science-Star is built on **ReAct** with planning, action, memory, and reflection. It also supports **Humanity's Last Exam (HLE)** and **GAIA**, with tools for search, crawling, PDF processing, browsing, and retrieval, plus end-to-end visualization.
 
 > **Also check out [Awesome-Agent-Craft](https://github.com/Melmaphother/Awesome-Agent-Craft)**: Our curated collection of papers and benchmarks on unlocking the potential of Scientific AI Agents.
 
